@@ -1,0 +1,19 @@
+{
+  "name": "mudrivo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mudrivo: GST calculator, live currency exchange and finance assistant",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev:backend": "node --watch backend/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/validate.test.js backend/tests/frankfurter.test.js && npm --prefix frontend test"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "zod": "^3.24.1"
+  }
+}
